@@ -116,7 +116,7 @@ Try it in the browser: https://mindlyft.io/tools/follow-up-email-grader
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). The Mindlyft name and logo are not covered by the licence.
 
 ---
 
