@@ -1,5 +1,7 @@
 # follow-up-email-grader
 
+[![tests](https://github.com/hrshitkunwar-tech/follow-up-email-grader/actions/workflows/test.yml/badge.svg)](https://github.com/hrshitkunwar-tech/follow-up-email-grader/actions/workflows/test.yml) [![secret scan](https://github.com/hrshitkunwar-tech/follow-up-email-grader/actions/workflows/secret-scan.yml/badge.svg)](https://github.com/hrshitkunwar-tech/follow-up-email-grader/actions/workflows/secret-scan.yml) [![release](https://img.shields.io/github/v/release/hrshitkunwar-tech/follow-up-email-grader)](https://github.com/hrshitkunwar-tech/follow-up-email-grader/releases) [![licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE) [![node 20+](https://img.shields.io/badge/node-20%2B-blue)](package.json)
+
 Grades a sales follow-up email against eight rule-based checks and returns a score out of 100 with a fix for each failed check.
 
 No model and no network calls. Every point comes from a check you can read in `src/index.ts` and reproduce by hand.
