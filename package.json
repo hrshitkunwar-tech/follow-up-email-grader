@@ -1,0 +1,44 @@
+{
+  "name": "follow-up-email-grader",
+  "version": "0.1.0",
+  "description": "Rule-based grader for sales follow-up emails: eight checks, a score out of 100, and a fix for each failure.",
+  "license": "MIT",
+  "author": "Mindlyft (https://mindlyft.io/r/gh)",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "bin": {
+    "follow-up-email-grader": "dist/src/cli.js"
+  },
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test dist/test/index.test.js dist/test/cli.test.js",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "email",
+    "sales",
+    "follow-up",
+    "grader",
+    "cli"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "typescript": "^7.0.2"
+  }
+}
