@@ -21,22 +21,26 @@ Verdicts: 90 and above "Ready to send", 70 to 89 "Close", 40 to 69 "Not yet", be
 
 ## Quickstart
 
-Requires Node 20 or later.
+Requires Node 20 or later. It installs straight from this repository and builds on first run.
 
 ```sh
-npx follow-up-email-grader email.txt
+npx github:hrshitkunwar-tech/follow-up-email-grader email.txt
 ```
 
 The email file is plain text. A first line starting `Subject:` is read as the subject line; the rest is the body. You can also pass the subject as a flag and pipe the body in:
 
 ```sh
-cat body.txt | npx follow-up-email-grader --subject "Acme: pricing sheet + Thursday call"
-npx follow-up-email-grader email.txt --json
+cat body.txt | npx github:hrshitkunwar-tech/follow-up-email-grader --subject "Acme: pricing sheet + Thursday call"
+npx github:hrshitkunwar-tech/follow-up-email-grader email.txt --json
 ```
 
 Options: `--subject <text>`, `--json`, `-h`/`--help`. Use `-` as the file name to read stdin.
 
 ### As a library
+
+```sh
+npm install github:hrshitkunwar-tech/follow-up-email-grader
+```
 
 ```ts
 import { gradeFollowUp, failedFirst, fixList } from 'follow-up-email-grader'
@@ -67,7 +71,7 @@ Best,
 Casey
 ```
 
-`npx follow-up-email-grader email.txt` prints:
+`npx github:hrshitkunwar-tech/follow-up-email-grader email.txt` prints:
 
 ```text
 Score: 10/100. Start again from the template. This one reads as a nudge, not a follow-up.
